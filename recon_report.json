@@ -1,0 +1,27 @@
+{
+  "target": "10.128.128.128",
+  "scan_time": "2026-06-29T16:42:27",
+  "hosts": [
+    {
+      "ip": "10.128.128.128",
+      "open_ports": [
+        53,
+        80
+      ],
+      "services": [
+        {
+          "port": 53,
+          "service": "DNS",
+          "banner": ""
+        },
+        {
+          "port": 80,
+          "service": "HTTP",
+          "banner": "Server: lighttpd/1.4.39"
+        }
+      ],
+      "ttl": 64,
+      "os_guess": "Linux / Unix-like (TTL <= 64)"
+    }
+  ]
+}
